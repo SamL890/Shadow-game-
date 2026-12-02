@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 264b9daab3034304d8f8ec5a5c01e6ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -215828283749807554
+    second: Leduc-S-Remote-Laser-Spritesheet_0
+  - first:
+      213: -6351161083048047057
+    second: Leduc-S-Remote-Laser-Spritesheet_1
+  - first:
+      213: 3736594537066816348
+    second: Leduc-S-Remote-Laser-Spritesheet_2
+  - first:
+      213: 4726758374732226387
+    second: Leduc-S-Remote-Laser-Spritesheet_3
+  - first:
+      213: 2886956751450935510
+    second: Leduc-S-Remote-Laser-Spritesheet_4
+  - first:
+      213: -8238206599986237950
+    second: Leduc-S-Remote-Laser-Spritesheet_5
+  - first:
+      213: 6161527501886646952
+    second: Leduc-S-Remote-Laser-Spritesheet_6
+  - first:
+      213: -4527676397339761601
+    second: Leduc-S-Remote-Laser-Spritesheet_7
+  - first:
+      213: -7850761137129917378
+    second: Leduc-S-Remote-Laser-Spritesheet_8
+  - first:
+      213: 7855929511234897725
+    second: Leduc-S-Remote-Laser-Spritesheet_9
+  - first:
+      213: -856616700197261220
+    second: Leduc-S-Remote-Laser-Spritesheet_10
+  - first:
+      213: -7549882545720201426
+    second: Leduc-S-Remote-Laser-Spritesheet_11
+  - first:
+      213: -8552866704050326859
+    second: Leduc-S-Remote-Laser-Spritesheet_12
+  - first:
+      213: -5662298206904549162
+    second: Leduc-S-Remote-Laser-Spritesheet_13
+  - first:
+      213: 7935809500036521768
+    second: Leduc-S-Remote-Laser-Spritesheet_14
+  - first:
+      213: -8522598904371630688
+    second: Leduc-S-Remote-Laser-Spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 52
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a4c96c159310df0800000000000000
+      internalID: -215828283749807554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 52
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ec2a515a42cd7a0800000000000000
+      internalID: -6351161083048047057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 52
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5368832fec0bd330800000000000000
+      internalID: 3736594537066816348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 52
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f5409c2b1d89140800000000000000
+      internalID: 4726758374732226387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 52
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d01624aed7801820800000000000000
+      internalID: 2886956751450935510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 52
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eaa85ceb20cad80800000000000000
+      internalID: -8238206599986237950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 52
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aae0c72e94228550800000000000000
+      internalID: 6161527501886646952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 52
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34a4a62e467a21c0800000000000000
+      internalID: -4527676397339761601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34fde4475e7c0390800000000000000
+      internalID: -7850761137129917378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 0
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d370aa9944ed50d60800000000000000
+      internalID: 7855929511234897725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 0
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50331456afac14f0800000000000000
+      internalID: -856616700197261220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fec6e53dd693790800000000000000
+      internalID: -7549882545720201426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b270d53c0d1e4980800000000000000
+      internalID: -8552866704050326859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d08f1de7c97b61b0800000000000000
+      internalID: -5662298206904549162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fd8dec1b8a12e60800000000000000
+      internalID: 7935809500036521768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leduc-S-Remote-Laser-Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adabcd7375a9b980800000000000000
+      internalID: -8522598904371630688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Leduc-S-Remote-Laser-Spritesheet_0: -215828283749807554
+      Leduc-S-Remote-Laser-Spritesheet_1: -6351161083048047057
+      Leduc-S-Remote-Laser-Spritesheet_10: -856616700197261220
+      Leduc-S-Remote-Laser-Spritesheet_11: -7549882545720201426
+      Leduc-S-Remote-Laser-Spritesheet_12: -8552866704050326859
+      Leduc-S-Remote-Laser-Spritesheet_13: -5662298206904549162
+      Leduc-S-Remote-Laser-Spritesheet_14: 7935809500036521768
+      Leduc-S-Remote-Laser-Spritesheet_15: -8522598904371630688
+      Leduc-S-Remote-Laser-Spritesheet_2: 3736594537066816348
+      Leduc-S-Remote-Laser-Spritesheet_3: 4726758374732226387
+      Leduc-S-Remote-Laser-Spritesheet_4: 2886956751450935510
+      Leduc-S-Remote-Laser-Spritesheet_5: -8238206599986237950
+      Leduc-S-Remote-Laser-Spritesheet_6: 6161527501886646952
+      Leduc-S-Remote-Laser-Spritesheet_7: -4527676397339761601
+      Leduc-S-Remote-Laser-Spritesheet_8: -7850761137129917378
+      Leduc-S-Remote-Laser-Spritesheet_9: 7855929511234897725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
