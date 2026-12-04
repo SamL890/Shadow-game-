@@ -40,6 +40,17 @@ public class PlayerMovement : MonoBehaviour
         {
             walljumptime -= Time.deltaTime;
         }
+        if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f)
+        {
+            GetComponent<Animator>().SetBool("isidel", false);
+        }
+        else
+        {
+
+            GetComponent<Animator>().SetBool("isidel", true);
+
+        }
+
     }
 
     private void OnDestroy()
@@ -50,12 +61,15 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnMove(InputAction.CallbackContext ctx)
     {
+        
         moveInput = ctx.ReadValue<Vector2>().x;
 
         if (moveInput > 0)
             spriteRenderer.flipX = false;
         else if (moveInput < 0)
             spriteRenderer.flipX = true;
+       
+        
     }
 
     public void OnJump(InputAction.CallbackContext ctx)

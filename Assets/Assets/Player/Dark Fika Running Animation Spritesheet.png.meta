@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: a5400b0840f009a46989faa85299f41d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5820720698879406178
+    second: Dark Fika Running Animation Spritesheet_0
+  - first:
+      213: -2620138022942272821
+    second: Dark Fika Running Animation Spritesheet_1
+  - first:
+      213: 4323865002550614669
+    second: Dark Fika Running Animation Spritesheet_2
+  - first:
+      213: -6023651109347114078
+    second: Dark Fika Running Animation Spritesheet_3
+  - first:
+      213: 8961359018411080440
+    second: Dark Fika Running Animation Spritesheet_4
+  - first:
+      213: -4803294170823542454
+    second: Dark Fika Running Animation Spritesheet_5
+  - first:
+      213: 3632642150493843865
+    second: Dark Fika Running Animation Spritesheet_6
+  - first:
+      213: -3463027740153227551
+    second: Dark Fika Running Animation Spritesheet_7
+  - first:
+      213: -4984349739137303754
+    second: Dark Fika Running Animation Spritesheet_8
+  - first:
+      213: 315812039597621546
+    second: Dark Fika Running Animation Spritesheet_9
+  - first:
+      213: 3108627082314736816
+    second: Dark Fika Running Animation Spritesheet_10
+  - first:
+      213: -5135040120456987617
+    second: Dark Fika Running Animation Spritesheet_11
+  - first:
+      213: 550609425659721439
+    second: Dark Fika Running Animation Spritesheet_12
+  - first:
+      213: -2844780028673382133
+    second: Dark Fika Running Animation Spritesheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 191
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2607879d2aa57c050800000000000000
+      internalID: 5820720698879406178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 191
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc21808a95663abd0800000000000000
+      internalID: -2620138022942272821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 191
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ad5cd9f44710c30800000000000000
+      internalID: 4323865002550614669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 191
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a34a701b31b76ca0800000000000000
+      internalID: -6023651109347114078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 127
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fab2254c842d5c70800000000000000
+      internalID: 8961359018411080440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 127
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49bb5c8665475db0800000000000000
+      internalID: -4803294170823542454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 127
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991fb401accb96230800000000000000
+      internalID: 3632642150493843865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 127
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6d7d44e9ad0ffc0800000000000000
+      internalID: -3463027740153227551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 63
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bf86a025804dab0800000000000000
+      internalID: -4984349739137303754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 63
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a210204706df16400800000000000000
+      internalID: 315812039597621546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 63
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b467847cdf042b20800000000000000
+      internalID: 3108627082314736816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 63
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c38c0973cacb8b0800000000000000
+      internalID: -5135040120456987617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6fd6afa5824a700800000000000000
+      internalID: 550609425659721439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark Fika Running Animation Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b092cced2af4588d0800000000000000
+      internalID: -2844780028673382133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dark Fika Running Animation Spritesheet_0: 5820720698879406178
+      Dark Fika Running Animation Spritesheet_1: -2620138022942272821
+      Dark Fika Running Animation Spritesheet_10: 3108627082314736816
+      Dark Fika Running Animation Spritesheet_11: -5135040120456987617
+      Dark Fika Running Animation Spritesheet_12: 550609425659721439
+      Dark Fika Running Animation Spritesheet_13: -2844780028673382133
+      Dark Fika Running Animation Spritesheet_2: 4323865002550614669
+      Dark Fika Running Animation Spritesheet_3: -6023651109347114078
+      Dark Fika Running Animation Spritesheet_4: 8961359018411080440
+      Dark Fika Running Animation Spritesheet_5: -4803294170823542454
+      Dark Fika Running Animation Spritesheet_6: 3632642150493843865
+      Dark Fika Running Animation Spritesheet_7: -3463027740153227551
+      Dark Fika Running Animation Spritesheet_8: -4984349739137303754
+      Dark Fika Running Animation Spritesheet_9: 315812039597621546
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
