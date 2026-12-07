@@ -1,55 +1,16 @@
 fileFormatVersion: 2
-guid: 30be0de7dda2d864c87f4326318f6926
+guid: cc2e0eb351ce04f488ca7739cea61a91
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6377100094370454506
-    second: Sequester Tilemap Dark PNG_0
+      213: 4506640461622119288
+    second: Dark_level_Tiles_0
   - first:
-      213: -7776866193004938526
-    second: Sequester Tilemap Dark PNG_1
+      213: 1144237106739508523
+    second: Dark_level_Tiles_1
   - first:
-      213: 5685474697890329723
-    second: Sequester Tilemap Dark PNG_2
-  - first:
-      213: -8489525089956131803
-    second: Sequester Tilemap Dark PNG_3
-  - first:
-      213: -2753595062751508590
-    second: Sequester Tilemap Dark PNG_4
-  - first:
-      213: 8405358025672975085
-    second: Sequester Tilemap Dark PNG_5
-  - first:
-      213: -6088167158430690402
-    second: Sequester Tilemap Dark PNG_6
-  - first:
-      213: 9118123760582046081
-    second: Sequester Tilemap Dark PNG_7
-  - first:
-      213: -2415178791448656651
-    second: Sequester Tilemap Dark PNG_8
-  - first:
-      213: -7622608346684780051
-    second: Sequester Tilemap Dark PNG_9
-  - first:
-      213: -8858530671346031953
-    second: Sequester Tilemap Dark PNG_10
-  - first:
-      213: 2831564968835256126
-    second: Sequester Tilemap Dark PNG_11
-  - first:
-      213: -3809103640966860914
-    second: Sequester Tilemap Dark PNG_12
-  - first:
-      213: -3828103672035501608
-    second: Sequester Tilemap Dark PNG_13
-  - first:
-      213: -6325182350312653483
-    second: Sequester Tilemap Dark PNG_14
-  - first:
-      213: -6414521194206699839
-    second: Sequester Tilemap Dark PNG_15
+      213: 2727074323569652846
+    second: Dark_level_Tiles_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -82,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -93,10 +54,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -119,7 +80,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -171,353 +132,463 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_0
+      name: Dark_level_Tiles_0
       rect:
         serializedVersion: 2
-        x: 55
-        y: 876
-        width: 650
-        height: 650
+        x: 0
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 61460f1604dff77a0800000000000000
-      internalID: -6377100094370454506
+      spriteID: 87b83656f9dca8e30800000000000000
+      internalID: 4506640461622119288
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_1
+      name: Dark_level_Tiles_1
       rect:
         serializedVersion: 2
-        x: 752
-        y: 1308
-        width: 218
-        height: 218
+        x: 32
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2ea323ca665031490800000000000000
-      internalID: -7776866193004938526
+      spriteID: b25770e069521ef00800000000000000
+      internalID: 1144237106739508523
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_2
+      name: Dark_level_Tiles_2
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1312
-        width: 218
-        height: 218
+        x: 64
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b7479336d1dd6ee40800000000000000
-      internalID: 5685474697890329723
+      spriteID: e64357c06a388d520800000000000000
+      internalID: 2727074323569652846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_3
+      name: Dark_level_Tiles_3
       rect:
         serializedVersion: 2
-        x: 1301
-        y: 876
-        width: 218
-        height: 650
+        x: 96
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 52c066df8e52f2a80800000000000000
-      internalID: -8489525089956131803
+      spriteID: f7eae28f2bbae9b42b955f928d77d1f1
+      internalID: 1870392107
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_4
+      name: Dark_level_Tiles_4
       rect:
         serializedVersion: 2
-        x: 752
-        y: 1010
-        width: 215
-        height: 218
+        x: 128
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2974d6d21e349c9d0800000000000000
-      internalID: -2753595062751508590
+      spriteID: e23cd0964f021464aaa40833262a9799
+      internalID: -788054990
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_5
+      name: Dark_level_Tiles_5
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1010
-        width: 218
-        height: 218
+        x: 160
+        y: 616
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de267324794d5a470800000000000000
-      internalID: 8405358025672975085
+      spriteID: e904d29e9dbd39b45961753b9f82df88
+      internalID: 46283127
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_6
+      name: Dark_level_Tiles_7
       rect:
         serializedVersion: 2
-        x: 55
-        y: 120
-        width: 650
-        height: 650
+        x: 0
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e931a84d93c728ba0800000000000000
-      internalID: -6088167158430690402
+      spriteID: 5e3c8c9339664924ca958da0a898dbb1
+      internalID: -523567132
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_7
+      name: Dark_level_Tiles_8
       rect:
         serializedVersion: 2
-        x: 752
-        y: 432
-        width: 432
-        height: 434
+        x: 32
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 181ba8710451a8e70800000000000000
-      internalID: 9118123760582046081
+      spriteID: 02350f49a0ea0f041b5a5f9ac3f98140
+      internalID: 1994003019
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_8
+      name: Dark_level_Tiles_9
       rect:
         serializedVersion: 2
-        x: 1234
-        y: 681
-        width: 96
-        height: 97
+        x: 64
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f445a27faf8b7ed0800000000000000
-      internalID: -2415178791448656651
+      spriteID: 515eb21ab47c36f428933a6e6932c1a4
+      internalID: -1234401338
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_9
+      name: Dark_level_Tiles_10
       rect:
         serializedVersion: 2
-        x: 1371
-        y: 681
-        width: 110
-        height: 89
+        x: 96
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de11de1581e073690800000000000000
-      internalID: -7622608346684780051
+      spriteID: 320445e1cd11e8d4d834dee38a2737e1
+      internalID: 1561493250
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_10
+      name: Dark_level_Tiles_11
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 527
-        width: 96
-        height: 110
+        x: 128
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa26486f94d201580800000000000000
-      internalID: -8858530671346031953
+      spriteID: f6c1d0c7dc6a9b340a27b45829c373a4
+      internalID: -1980266580
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_11
+      name: Dark_level_Tiles_12
       rect:
         serializedVersion: 2
-        x: 1378
-        y: 543
-        width: 96
-        height: 83
+        x: 160
+        y: 584
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e3f8ddd365dbb4720800000000000000
-      internalID: 2831564968835256126
+      spriteID: d643a15086fcbec4ca76479a4c9a7b3c
+      internalID: 1650573193
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_12
+      name: Dark_level_Tiles_13
       rect:
         serializedVersion: 2
-        x: 752
-        y: 324
-        width: 218
-        height: 56
+        x: 0
+        y: 552
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e8fe5878b68532bc0800000000000000
-      internalID: -3809103640966860914
+      spriteID: 876c6bf8e694be243be3ddf311cc3b45
+      internalID: 1460673656
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_13
+      name: Dark_level_Tiles_14
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 162
-        width: 218
-        height: 218
+        x: 32
+        y: 552
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8d994f01ef7dfdac0800000000000000
-      internalID: -3828103672035501608
+      spriteID: f983a73e20a291c46bca360ed4051282
+      internalID: 1699597730
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_14
+      name: Dark_level_Tiles_15
       rect:
         serializedVersion: 2
-        x: 1282
-        y: 162
-        width: 218
-        height: 218
+        x: 64
+        y: 552
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 55d3b062a207838a0800000000000000
-      internalID: -6325182350312653483
+      spriteID: 6d8363a75dfab304e9b34c5f9e760a32
+      internalID: 1760598324
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sequester Tilemap Dark PNG_15
+      name: Dark_level_Tiles_16
       rect:
         serializedVersion: 2
-        x: 752
-        y: 39
-        width: 218
-        height: 191
+        x: 96
+        y: 552
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c42d5f508cc491499c04f9043e23acb
+      internalID: 1973624301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_level_Tiles_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 552
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d7b4828d6fec54e9717cde88db0b74
+      internalID: -233864568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_level_Tiles_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 632
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ce581f95fa0bf6a0800000000000000
-      internalID: -6414521194206699839
+      spriteID: bc16d27f4d209134ab1b811faf023427
+      internalID: 1668856667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_level_Tiles_18
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 632
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd4a030a0117c641856cce85ebb4893
+      internalID: 804295907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_level_Tiles_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 616
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696e25c0360ccb245b7639be93f6d045
+      internalID: -1468918331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dark_level_Tiles_20
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 616
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d907fe8f267f9419965242e772b71b
+      internalID: -1763718869
       vertices: []
       indices: 
       edges: []
@@ -526,7 +597,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6833134803e36004c8c91bf3a4df4825
     internalID: 0
     vertices: []
     indices: 
@@ -534,24 +605,31 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Sequester Tilemap Dark PNG_0: -6377100094370454506
-      Sequester Tilemap Dark PNG_1: -7776866193004938526
-      Sequester Tilemap Dark PNG_10: -8858530671346031953
-      Sequester Tilemap Dark PNG_11: 2831564968835256126
-      Sequester Tilemap Dark PNG_12: -3809103640966860914
-      Sequester Tilemap Dark PNG_13: -3828103672035501608
-      Sequester Tilemap Dark PNG_14: -6325182350312653483
-      Sequester Tilemap Dark PNG_15: -6414521194206699839
-      Sequester Tilemap Dark PNG_2: 5685474697890329723
-      Sequester Tilemap Dark PNG_3: -8489525089956131803
-      Sequester Tilemap Dark PNG_4: -2753595062751508590
-      Sequester Tilemap Dark PNG_5: 8405358025672975085
-      Sequester Tilemap Dark PNG_6: -6088167158430690402
-      Sequester Tilemap Dark PNG_7: 9118123760582046081
-      Sequester Tilemap Dark PNG_8: -2415178791448656651
-      Sequester Tilemap Dark PNG_9: -7622608346684780051
+      Dark_level_Tiles_0: 4506640461622119288
+      Dark_level_Tiles_1: 1144237106739508523
+      Dark_level_Tiles_10: 1561493250
+      Dark_level_Tiles_11: -1980266580
+      Dark_level_Tiles_12: 1650573193
+      Dark_level_Tiles_13: 1460673656
+      Dark_level_Tiles_14: 1699597730
+      Dark_level_Tiles_15: 1760598324
+      Dark_level_Tiles_16: 1973624301
+      Dark_level_Tiles_17: -233864568
+      Dark_level_Tiles_18: 804295907
+      Dark_level_Tiles_19: -1468918331
+      Dark_level_Tiles_2: 2727074323569652846
+      Dark_level_Tiles_20: -1763718869
+      Dark_level_Tiles_3: 1870392107
+      Dark_level_Tiles_4: -788054990
+      Dark_level_Tiles_5: 46283127
+      Dark_level_Tiles_6: 1668856667
+      Dark_level_Tiles_7: -523567132
+      Dark_level_Tiles_8: 1994003019
+      Dark_level_Tiles_9: -1234401338
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

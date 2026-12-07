@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5259300185895858100}
+  - component: {fileID: 1236481089445278627}
   - component: {fileID: 4614950016698264636}
   - component: {fileID: 9215761514577964098}
   - component: {fileID: 3418598910122724870}
@@ -37,6 +38,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1236481089445278627
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8140369552053534182}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0be6b537e87029f4b9047d54315aa43a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!212 &4614950016698264636
 SpriteRenderer:
   serializedVersion: 3
@@ -312,6 +335,9 @@ MonoBehaviour:
   spriteRenderer: {fileID: 4614950016698264636}
   moveSpeed: 7
   jumpForce: 7
+  interactionLayer:
+    serializedVersion: 2
+    m_Bits: 0
   isGrounded: 0
 --- !u!114 &6085106868727892857
 MonoBehaviour:
