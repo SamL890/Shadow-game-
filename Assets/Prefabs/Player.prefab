@@ -308,7 +308,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 9d58cfa268d97b44a876530e4e8c5067, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -335,10 +335,19 @@ MonoBehaviour:
   spriteRenderer: {fileID: 4614950016698264636}
   moveSpeed: 7
   jumpForce: 7
+  jumpDamp: 0.75
+  moveInput: 0
+  gravityForce: 0.98
   interactionLayer:
     serializedVersion: 2
     m_Bits: 0
   isGrounded: 0
+  isTouchingWall: 0
+  wallJumpForce: 4
+  wallJumpTime: 0
+  wallJTStatic: 2
+  lastJumpWall: {fileID: 0}
+  currentWall: {fileID: 0}
 --- !u!114 &6085106868727892857
 MonoBehaviour:
   m_ObjectHideFlags: 0

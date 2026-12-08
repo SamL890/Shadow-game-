@@ -1,5 +1,7 @@
+using System;
 using System.Collections.Generic;
 using Unity.VisualScripting;
+using Unity.VisualScripting.Antlr3.Runtime.Tree;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -13,19 +15,23 @@ public class PlayerMovement : MonoBehaviour
     public SpriteRenderer spriteRenderer;
 
     [Header("Movement Settings")]
-    public float moveSpeed = 5f;
-    public float jumpForce = 10f;
-    private float moveInput;
+    public float moveSpeed;
+    public float jumpForce;
+    public float jumpDamp;
+    public float moveInput; // Debug info for movement
+    public float gravityForce; // Gravity Value
     public LayerMask interactionLayer;
 
-    [Header("Boolean Settings")]
+    [Header("Boolean Settings")] // really just debug info for the boolean statements
     public bool isGrounded;
-    private bool isTouchingWall;
+    public bool isTouchingWall;
 
     [Header("Walljump Settings")]
-    private float walljumptime;
-    private Collider2D lastJumpWall;
-    private Collider2D currentWall;
+    public float wallJumpForce; // The force applied to the player when wall jumping
+    public float wallJumpTime;
+    public float wallJTStatic; // How far the player moves until they regain movement
+    public Collider2D lastJumpWall;
+    public Collider2D currentWall; // Gets current wall
 
     void Awake()
     {
@@ -46,20 +52,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        if (walljumptime >= 0)
-        {
-            walljumptime -= Time.deltaTime;
-        }
-        if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f)
-        {
-            GetComponent<Animator>().SetBool("isIdle", false);
-        }
-        else
-        {
+        if (wallJumpTime >= 0) wallJumpTime -= Time.deltaTime;
 
-            GetComponent<Animator>().SetBool("isIdle", true);
+        if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f) GetComponent<Animator>().SetBool("isIdle", false);
 
-        }
+        //if (/*(!isGrounded && isTouchingWall) ||*/ !(isGrounded && isTouchingWall)) rb.linearVelocityY = -gravityForce;
+        else GetComponent<Animator>().SetBool("isIdle", true);
 
     }
 
@@ -75,13 +73,26 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputAction.CallbackContext ctx)
     {
-        if (!ctx.performed)
-            return;
-
-        if (isGrounded) // if grounded do jump method
-            Jump();
-        else if (isTouchingWall) // if touching wall do wallJump method
-            WallJump();
+        if (ctx.performed) // If player holds down the jump button do full power jump
+        {
+            if (isGrounded) 
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
+                isGrounded = false;
+            }
+            else if (isTouchingWall)
+                WallJump(true);
+        }
+        else if (ctx.canceled) // If player taps the jump button do a dampened jump
+        {
+            if (isGrounded)
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
+                isGrounded = false;
+            }
+            else if (isTouchingWall)
+                WallJump(false);
+        }
     }
 
     public void OnInteract(InputAction.CallbackContext ctx)
@@ -94,23 +105,17 @@ public class PlayerMovement : MonoBehaviour
         {
             I.interact();
         }
-    }
-
-    private void Jump()
-    {
-        rb.linearVelocityY = jumpForce;
-        isGrounded = false;
-    }
-
-    private void WallJump()
+    }   
+    private void WallJump(Boolean can)
     {
         float x = Mathf.Sign(currentWall.transform.position.x - transform.position.x);
 
-        rb.linearVelocity = new(-x * jumpForce, jumpForce);
+        if (!can) rb.linearVelocity = new(-x * wallJumpForce , jumpForce);
+        else if (can) rb.linearVelocity = new(-x * wallJumpForce * jumpDamp, jumpForce * jumpDamp);
         isTouchingWall = false;
         currentWall = null;
 
-        walljumptime = 2;
+        wallJumpTime = wallJTStatic;
     }
 
     private void FixedUpdate() // Movement
@@ -119,10 +124,10 @@ public class PlayerMovement : MonoBehaviour
         {
             isTouchingWall = false;
             currentWall = null;
-            walljumptime = 0;
+            wallJumpTime = 0;
         }
 
-        if (walljumptime <= 0)
+        if (wallJumpTime <= 0)
         {
             rb.linearVelocityX = moveInput * moveSpeed;
         }
