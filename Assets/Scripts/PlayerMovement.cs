@@ -56,7 +56,6 @@ public class PlayerMovement : MonoBehaviour
 
         if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f) GetComponent<Animator>().SetBool("isIdle", false);
 
-        //if (/*(!isGrounded && isTouchingWall) ||*/ !(isGrounded && isTouchingWall)) rb.linearVelocityY = -gravityForce;
         else GetComponent<Animator>().SetBool("isIdle", true);
 
     }
