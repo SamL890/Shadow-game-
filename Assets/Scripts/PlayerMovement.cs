@@ -80,7 +80,7 @@ public class PlayerMovement : MonoBehaviour
                 isGrounded = false;
             }
             else if (isTouchingWall)
-                WallJump(true);
+                WallJump(false);
         }
         else if (ctx.canceled) // If player taps the jump button do a dampened jump
         {
@@ -90,7 +90,7 @@ public class PlayerMovement : MonoBehaviour
                 isGrounded = false;
             }
             else if (isTouchingWall)
-                WallJump(false);
+                WallJump(true);
         }
     }
 

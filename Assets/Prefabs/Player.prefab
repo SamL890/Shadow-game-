@@ -334,7 +334,7 @@ MonoBehaviour:
   rb: {fileID: 8928829301593170290}
   spriteRenderer: {fileID: 4614950016698264636}
   moveSpeed: 7
-  jumpForce: 7
+  jumpForce: 10
   jumpDamp: 0.75
   moveInput: 0
   gravityForce: 0.98
