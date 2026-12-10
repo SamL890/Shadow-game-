@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 148073241}
   - component: {fileID: 148073240}
   - component: {fileID: 148073239}
-  m_Layer: 3
+  m_Layer: 7
   m_Name: Ground (2)
   m_TagString: Wall
   m_Icon: {fileID: 0}
@@ -269,7 +269,7 @@ GameObject:
   - component: {fileID: 256219021}
   - component: {fileID: 256219020}
   - component: {fileID: 256219019}
-  m_Layer: 3
+  m_Layer: 7
   m_Name: Ground (3)
   m_TagString: Wall
   m_Icon: {fileID: 0}
@@ -408,7 +408,7 @@ GameObject:
   - component: {fileID: 289536196}
   - component: {fileID: 289536195}
   - component: {fileID: 289536194}
-  m_Layer: 3
+  m_Layer: 7
   m_Name: Ground (1)
   m_TagString: Wall
   m_Icon: {fileID: 0}
@@ -595,9 +595,9 @@ GameObject:
   - component: {fileID: 500425806}
   - component: {fileID: 500425805}
   - component: {fileID: 500425804}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Fade
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -671,6 +671,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 500425802}
   m_CullTransparentMesh: 1
+--- !u!114 &640349429 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6085106868727892857, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+  m_PrefabInstance: {fileID: 8492628298198161155}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ceaa16fc7d922d4fa83dcb3d2f12785, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::screeanswicjh
+--- !u!114 &640349430 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+  m_PrefabInstance: {fileID: 8492628298198161155}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7bb6390d2fa0984b9df8946e7f84508, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Simpelmovement
 --- !u!1 &1406517902
 GameObject:
   m_ObjectHideFlags: 0
@@ -922,7 +944,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1786234186}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: -4.5, z: 0}
   m_LocalScale: {x: 19.5, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1197,6 +1219,174 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: Sides
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: sideOne
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: sideTwo
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: drawDebug
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.size
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_ActionId
+      value: f1ba0d36-48eb-4cd5-b651-1c94a6531f70
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionId
+      value: c95b2375-e6d9-4b88-9c4c-c5e76515df4b
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_ActionId
+      value: 7607c7b6-cd76-4816-beef-bd0341cfe950
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[4].m_ActionId
+      value: 15cef263-9014-4fd5-94d9-4e4a6234a6ef
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[5].m_ActionId
+      value: 32b35790-4ed0-4e9a-aa41-69ac6d629449
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[6].m_ActionId
+      value: 3c7022bf-7922-4f7c-a998-c437916075ad
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[7].m_ActionId
+      value: 44b200b1-1557-4083-816c-b22cbdf77ddf
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionId
+      value: dad70c86-b58c-4b17-88ad-f5e53adf419e
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionId
+      value: 0489e84a-4833-4c40-bfae-cea84b696689
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionId
+      value: 24908448-c609-4bc3-a128-ea258674378a
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[11].m_ActionId
+      value: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_ActionId
+      value: 6cd388e6-ce70-44cc-8c36-882cc2002adc
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_ActionName
+      value: 'Player/Jump[/Keyboard/space]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionName
+      value: 'UI/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[3].m_ActionName
+      value: 'UI/Submit[/Keyboard/enter]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[4].m_ActionName
+      value: 'UI/Cancel[/Keyboard/escape]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[5].m_ActionName
+      value: 'UI/Point[/Mouse/position,/Pen/position]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[6].m_ActionName
+      value: 'UI/Click[/Mouse/leftButton,/Pen/tip]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[7].m_ActionName
+      value: 'UI/RightClick[/Mouse/rightButton]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[8].m_ActionName
+      value: 'UI/MiddleClick[/Mouse/middleButton]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionName
+      value: 'UI/ScrollWheel[/Mouse/scroll]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionName
+      value: UI/TrackedDevicePosition
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[11].m_ActionName
+      value: UI/TrackedDeviceOrientation
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_ActionName
+      value: 'Player/switch[/Keyboard/q]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 640349430}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 640349429}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnJump
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnSwitchScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerMovement, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: screeanswicjh, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[1].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_ActionEvents.Array.data[12].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1208,8 +1398,8 @@ SceneRoots:
   m_Roots:
   - {fileID: 1802695935}
   - {fileID: 8492628298198161155}
-  - {fileID: 1786234189}
   - {fileID: 289536196}
+  - {fileID: 1786234189}
   - {fileID: 148073241}
   - {fileID: 256219021}
   - {fileID: 305446232}

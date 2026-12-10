@@ -13,18 +13,15 @@ public class PlayerMovement : MonoBehaviour
     [Header("Player Objects")]
     public Rigidbody2D rb;
     public SpriteRenderer spriteRenderer;
+    public float playerHalfHeight;
 
     [Header("Movement Settings")]
     public float moveSpeed;
     public float jumpForce;
-    public float jumpDamp;
+    public float jumpDamp; // the amount the jump is dampened when a lesser jump is performed
     public float moveInput; // Debug info for movement
     public float gravityForce; // Gravity Value
     public LayerMask interactionLayer;
-
-    [Header("Boolean Settings")] // really just debug info for the boolean statements
-    public bool isGrounded;
-    public bool isTouchingWall;
 
     [Header("Walljump Settings")]
     public float wallJumpForce; // The force applied to the player when wall jumping
@@ -33,6 +30,10 @@ public class PlayerMovement : MonoBehaviour
     public Collider2D lastJumpWall;
     public Collider2D currentWall; // Gets current wall
 
+    [Header("Debug")]
+    public bool drawDebug;
+
+    private void Start() => playerHalfHeight = spriteRenderer.bounds.extents.y;
     void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -52,6 +53,10 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        Debug.DrawRay(transform.position, Vector2.down * (playerHalfHeight + 0.1f), Color.green);
+        Debug.DrawRay(transform.position, Vector2.left * (playerHalfHeight + 0.1f), Color.green);
+        Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight + 0.1f), Color.green);
+
         if (wallJumpTime >= 0) wallJumpTime -= Time.deltaTime;
 
         if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f) GetComponent<Animator>().SetBool("isIdle", false);
@@ -64,84 +69,62 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = ctx.ReadValue<Vector2>().x; // Get the current direction the player is moving, Ex: Pressing Left would return -1, while pressing right would return 1
 
-        if (moveInput > 0) // Flip Sprite if facing a certain direction
-            spriteRenderer.flipX = false;
-        else if (moveInput < 0)
-            spriteRenderer.flipX = true;
+        if (moveInput > 0) spriteRenderer.flipX = false; // Sprite Flippr 
+        else if (moveInput < 0) spriteRenderer.flipX = true;
     }
 
     public void OnJump(InputAction.CallbackContext ctx)
     {
         if (ctx.performed) // If player holds down the jump button do full power jump
         {
-            if (isGrounded) 
+            if (groundCheck() || (groundCheck() && (wallCheckL() || wallCheckR())))
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
-                isGrounded = false;
+                currentWall = null;
+                wallJumpTime = 0;
+                Debug.Log("ground");
             }
-            else if (isTouchingWall)
+            else if ((wallCheckL() || wallCheckR()) && !groundCheck())
+            {
+                Debug.Log("Wall");
                 WallJump(false);
+            }
         }
-        else if (ctx.canceled) // If player taps the jump button do a dampened jump
+        /*else if (ctx.canceled) // If player taps the jump button do a dampened jump
         {
-            if (isGrounded)
+            if (groundCheck() || (groundCheck() && (wallCheckL() || wallCheckR())))
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
-                isGrounded = false;
+                currentWall = null;
+                wallJumpTime = 0;
+                Debug.Log("ground1");
             }
-            else if (isTouchingWall)
+            else if ((wallCheckL() || wallCheckR()) && !groundCheck())
+            {
+                Debug.Log("Wall1");
                 WallJump(true);
-        }
+            }
+        }*/
     }
-
-    public void OnInteract(InputAction.CallbackContext ctx)
-    {
-        if (!ctx.performed)
-            return;
-
-        var hit = Physics2D.OverlapBox(transform.position, transform.localScale * .5f, 0, interactionLayer);
-        if (hit && hit.TryGetComponent(out Interactable I))
-        {
-            I.interact();
-        }
-    }   
     private void WallJump(Boolean can)
     {
-        float x = Mathf.Sign(currentWall.transform.position.x - transform.position.x);
-
-        if (!can) rb.linearVelocity = new(-x * wallJumpForce , jumpForce);
-        else if (can) rb.linearVelocity = new(-x * wallJumpForce * jumpDamp, jumpForce * jumpDamp);
-        isTouchingWall = false;
-        currentWall = null;
+        if (!can) rb.linearVelocity = new(-(moveInput -1) * wallJumpForce, jumpForce);
+        else if (can) rb.linearVelocity = new(-(moveInput -1) * wallJumpForce, jumpForce * jumpDamp);
 
         wallJumpTime = wallJTStatic;
     }
 
     private void FixedUpdate() // Movement
     {
-        if (isGrounded) //if grounded disable walljump settings
-        {
-            isTouchingWall = false;
-            currentWall = null;
-            wallJumpTime = 0;
-        }
-
-        if (wallJumpTime <= 0)
-        {
-            rb.linearVelocityX = moveInput * moveSpeed;
-        }
+        if (wallJumpTime <= 0) rb.linearVelocityX = moveInput * moveSpeed;
     }
+
+    private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); 
+    private bool wallCheckL() => Physics2D.Raycast(transform.position, Vector2.left, playerHalfHeight + 0.1f, LayerMask.GetMask("Wall")); // Left Wall Check
+    private bool wallCheckR() => Physics2D.Raycast(transform.position, Vector2.right, playerHalfHeight + 0.1f, LayerMask.GetMask("Wall")); // Right Wall Check
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = true;
-        }
-        if (collision.gameObject.CompareTag("Wall"))
-        {
-            isTouchingWall = true;
-            currentWall = collision.collider;
-        }
+        if (collision.gameObject.CompareTag("Wall")) currentWall = collision.collider;
     }
 }
