@@ -1229,7 +1229,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5259300185895858100, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -2.75
       objectReference: {fileID: 0}
     - target: {fileID: 5259300185895858100, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1298,6 +1298,18 @@ PrefabInstance:
     - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: drawDebug
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: moveInStatic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: wallJumpTime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8928829301593170290, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_GravityScale
+      value: 2.5
       objectReference: {fileID: 0}
     - target: {fileID: 9215761514577964098, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: m_ActionEvents.Array.size

@@ -68,7 +68,7 @@ public class PlayerMovement : MonoBehaviour
             else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
         }
 
-        if (wallJumpTime >= 0) wallJumpTime -= Time.deltaTime;
+       // if (wallJumpTime >= 0) wallJumpTime -= Time.deltaTime;
 
         if (moveInput != 0) moveInStatic = moveInput; // Sets the moveInStatic Variable as the last Moveinput before it reaches 0
     }
@@ -83,7 +83,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputAction.CallbackContext ctx)
     {
-        if (ctx.performed) // If player holds down the jump button do full power jump
+        if (ctx.started) // If player holds down the jump button do full power jump
         {
             if (groundCheck() || (groundCheck() && wallCheck())) // Normal Jump
             {
@@ -116,14 +116,11 @@ public class PlayerMovement : MonoBehaviour
         if (!can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
         else if (can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
         currentWall = null;
-        wallJumpTime = 0;
     }
     private void WallJump(Boolean can)
     {
         if (!can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce);
         else if (can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce * jumpDamp);
-
-        wallJumpTime = wallJTStatic;
     }
 
     private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); // Check if on ground
@@ -141,6 +138,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (wallJumpTime <= 0) rb.linearVelocityX = moveInput * moveSpeed;
+        if (!wallCheck())
+        {
+            rb.linearVelocityX = moveInput * moveSpeed;
+        }
     }
 }
