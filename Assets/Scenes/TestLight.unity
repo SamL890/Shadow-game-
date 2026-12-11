@@ -1175,6 +1175,54 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Size.x
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Size.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 3418598910122724870, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 4614950016698264636, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1595542514, guid: 9ba84ea9f7b836d4fa62917f73c796f6, type: 3}
+    - target: {fileID: 4614950016698264636, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4614950016698264636, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4614950016698264636, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5259300185895858100, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5259300185895858100, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5259300185895858100, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1230,6 +1278,22 @@ PrefabInstance:
     - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: sideTwo
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: idleAnim
+      value: Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: jumpAnim
+      value: Jump
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: walkAnim
+      value: Walk
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: deathAnim
+      value: Death
       objectReference: {fileID: 0}
     - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
       propertyPath: drawDebug

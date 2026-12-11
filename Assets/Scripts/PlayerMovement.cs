@@ -19,21 +19,29 @@ public class PlayerMovement : MonoBehaviour
     public float moveSpeed;
     public float jumpForce;
     public float jumpDamp; // the amount the jump is dampened when a lesser jump is performed
-    public float moveInput; // Debug info for movement
     public float gravityForce; // Gravity Value
     public LayerMask interactionLayer;
 
-    [Header("Walljump Settings")]
+    [Header("Wall Jump Settings")]
     public float wallJumpForce; // The force applied to the player when wall jumping
     public float wallJumpTime;
     public float wallJTStatic; // How far the player moves until they regain movement
-    public Collider2D lastJumpWall;
     public Collider2D currentWall; // Gets current wall
 
+    [Header("Animation")]
+    public string idleAnim; // Different Animation Variables 
+    public string walkAnim;
+    public string jumpAnim;
+    public string wallAnim;
+    public string deathAnim;
+
     [Header("Debug")]
+    public float moveInput; // Debug info for movement
+    public float moveInStatic; // Saves Move Last Move Input, used for Wall Jump
     public bool drawDebug;
 
-    private void Start() => playerHalfHeight = spriteRenderer.bounds.extents.y;
+    private void Start() => playerHalfHeight = spriteRenderer.bounds.extents.y; // Sets the Variable "playerHalfHeight" to half the players height
+
     void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -53,16 +61,16 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        Debug.DrawRay(transform.position, Vector2.down * (playerHalfHeight + 0.1f), Color.green);
-        Debug.DrawRay(transform.position, Vector2.left * (playerHalfHeight + 0.1f), Color.green);
-        Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight + 0.1f), Color.green);
+        if (drawDebug) // Draw Raycasts
+        {
+            Debug.DrawRay(transform.position, Vector2.down * (playerHalfHeight + 0.1f), Color.green); // Down Raycast
+            if (moveInStatic < 0) Debug.DrawRay(transform.position, Vector2.left * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Left Raycast
+            else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
+        }
 
         if (wallJumpTime >= 0) wallJumpTime -= Time.deltaTime;
 
-        if (GetComponent<Rigidbody2D>().linearVelocity.magnitude > 0.1f) GetComponent<Animator>().SetBool("isIdle", false);
-
-        else GetComponent<Animator>().SetBool("isIdle", true);
-
+        if (moveInput != 0) moveInStatic = moveInput; // Sets the moveInStatic Variable as the last Moveinput before it reaches 0
     }
 
     public void OnMove(InputAction.CallbackContext ctx) // Move Method
@@ -77,54 +85,62 @@ public class PlayerMovement : MonoBehaviour
     {
         if (ctx.performed) // If player holds down the jump button do full power jump
         {
-            if (groundCheck() || (groundCheck() && (wallCheckL() || wallCheckR())))
+            if (groundCheck() || (groundCheck() && wallCheck())) // Normal Jump
             {
-                rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
-                currentWall = null;
-                wallJumpTime = 0;
                 Debug.Log("ground");
+                Jump(false);
             }
-            else if ((wallCheckL() || wallCheckR()) && !groundCheck())
+            else if (wallCheck() && !groundCheck()) // Wall Jump
             {
                 Debug.Log("Wall");
                 WallJump(false);
             }
         }
-        /*else if (ctx.canceled) // If player taps the jump button do a dampened jump
+        else if (ctx.canceled) // If player taps the jump button do a dampened jump
         {
-            if (groundCheck() || (groundCheck() && (wallCheckL() || wallCheckR())))
+            if (groundCheck() || (groundCheck() && wallCheck()))
             {
-                rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
-                currentWall = null;
-                wallJumpTime = 0;
                 Debug.Log("ground1");
+                Jump(true);
             }
-            else if ((wallCheckL() || wallCheckR()) && !groundCheck())
+            else if (wallCheck() && !groundCheck())
             {
                 Debug.Log("Wall1");
                 WallJump(true);
             }
-        }*/
+        }
+    }
+
+    private void Jump(Boolean can)
+    {
+        if (!can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
+        else if (can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
+        currentWall = null;
+        wallJumpTime = 0;
     }
     private void WallJump(Boolean can)
     {
-        if (!can) rb.linearVelocity = new(-(moveInput -1) * wallJumpForce, jumpForce);
-        else if (can) rb.linearVelocity = new(-(moveInput -1) * wallJumpForce, jumpForce * jumpDamp);
+        if (!can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce);
+        else if (can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce * jumpDamp);
 
         wallJumpTime = wallJTStatic;
     }
 
-    private void FixedUpdate() // Movement
+    private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); // Check if on ground
+    private bool wallCheck()
     {
-        if (wallJumpTime <= 0) rb.linearVelocityX = moveInput * moveSpeed;
-    }
-
-    private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); 
-    private bool wallCheckL() => Physics2D.Raycast(transform.position, Vector2.left, playerHalfHeight + 0.1f, LayerMask.GetMask("Wall")); // Left Wall Check
-    private bool wallCheckR() => Physics2D.Raycast(transform.position, Vector2.right, playerHalfHeight + 0.1f, LayerMask.GetMask("Wall")); // Right Wall Check
+        if (moveInStatic < 0) return Physics2D.Raycast(transform.position, Vector2.left, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Wall")); // Left Wall Check
+        else if (moveInStatic > 0) return Physics2D.Raycast(transform.position, Vector2.right, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Wall")); // Right Wall Check
+        else return false;
+    } // Check if on wall
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Wall")) currentWall = collision.collider;
+    }
+
+    private void FixedUpdate()
+    {
+        if (wallJumpTime <= 0) rb.linearVelocityX = moveInput * moveSpeed;
     }
 }

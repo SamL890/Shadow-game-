@@ -174,7 +174,7 @@
                     "name": "",
                     "id": "eb40bb66-4559-4dfa-9a2f-820438abb426",
                     "path": "<Keyboard>/space",
-                    "interactions": "Hold(duration=0.085,pressPoint=0.1),Tap(duration=0.084,pressPoint=0.1)",
+                    "interactions": "Press",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
                     "action": "Jump",
