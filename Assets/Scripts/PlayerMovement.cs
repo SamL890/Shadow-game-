@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using Unity.VisualScripting.Antlr3.Runtime.Tree;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -14,6 +15,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("Player Objects")]
     public Rigidbody2D rb;
     public SpriteRenderer spriteRenderer;
+    public Animator playerAnim;
     public float playerHalfHeight;
 
     [Header("Movement Settings")]
@@ -21,7 +23,7 @@ public class PlayerMovement : MonoBehaviour
     public float jumpForce;
     public float jumpDamp; // the amount the jump is dampened when a lesser jump is performed
     public float gravityForce; // Gravity Value
-    public bool canWalk;
+    public bool canMove;
     public LayerMask interactionLayer;
 
     [Header("Wall Jump Settings")]
@@ -31,6 +33,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("Animation")]
     public string idleAnim; // Different Animation Variables 
     public string walkAnim;
+    public string fallAnim;
     public string jumpAnim;
     public string wallAnim;
     public string deathAnim;
@@ -52,7 +55,6 @@ public class PlayerMovement : MonoBehaviour
             transform.position = position;
         }
     }
-
     private void OnDestroy()
     {
         Scene scene = SceneManager.GetActiveScene();
@@ -68,7 +70,18 @@ public class PlayerMovement : MonoBehaviour
             else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
         }
 
-        if (moveInput != 0) moveInStatic = moveInput; // Sets the moveInStatic Variable as the last Moveinput before it reaches 0
+        if (!groundCheck() && !wallCheck() || (moveInput == 0 && wallCheck()))
+        {
+            playerAnim.Play(fallAnim);
+            moveInStatic = moveInput;
+        }
+        else if (moveInput != 0)
+        {
+            moveInStatic = moveInput;
+            if (wallCheck() && !groundCheck()) playerAnim.Play(wallAnim);
+            else playerAnim.Play(walkAnim);
+        }
+        else playerAnim.Play(idleAnim);
     }
 
     public void OnMove(InputAction.CallbackContext ctx) // Move Method
@@ -83,30 +96,14 @@ public class PlayerMovement : MonoBehaviour
     {
         if (ctx.started) // If player holds down the jump button do full power jump
         {
-            if (groundCheck() || (groundCheck() && wallCheck())) // Normal Jump
-            {
-                Debug.Log("ground");
-                Jump(false);
-            }
-            else if (!groundCheck() && wallCheck()) // Wall Jump
-            {
-                Debug.Log("Wall");
-                WallJump(false);
-            }
+            if (groundCheck() || (groundCheck() && wallCheck())) Jump(false); // multiple checks exist to stop an issue of Player walljumping while also on ground
+            else if (!groundCheck() && wallCheck()) WallJump(false);
         }
-        /*else if (ctx.canceled) // If player taps the jump button do a dampened jump
+        if (ctx.canceled) // If input Canceled
         {
-            if (groundCheck() || (groundCheck() && wallCheck()))
-            {
-                Debug.Log("ground1");
-                Jump(true);
-            }
-            else if (!groundCheck() && wallCheck()) // Wall Jump
-            {
-                Debug.Log("Wall1");
-                WallJump(true);
-            }
-        }*/
+            if (groundCheck() || (groundCheck() && wallCheck())) Jump(true);
+            else if (!groundCheck() && wallCheck()) WallJump(true);
+        }
     }
 
     private void Jump(Boolean can)
@@ -114,21 +111,21 @@ public class PlayerMovement : MonoBehaviour
         if (!can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
         else if (can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
         currentWall = null;
+        StartCoroutine(moveCool(false));
     }
     private void WallJump(Boolean can)
     {
         if (!can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce);
         else if (can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce * jumpDamp);
-        StartCoroutine(walkCool());
+        StartCoroutine(moveCool(true));
     }
-    IEnumerator walkCool()
+    IEnumerator moveCool(Boolean can)
     {
-        if (canWalk)
+        if (can == true)
         {
-            canWalk = false;
-            Debug.Log("Enum");
-            yield return new WaitForSeconds(0.4f);
-            canWalk = true;
+            canMove = false;
+            yield return new WaitForSeconds(0.4f); // Wall Jump Cooldown
+            canMove = true;
         }
     }
 
@@ -147,9 +144,10 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!wallCheck() && canWalk && moveInput != 0)
+        if (!wallCheck())
         {
-            rb.linearVelocityX = moveInput * moveSpeed;
+            if ((moveInput != 0 && canMove)) rb.linearVelocityX = moveInput * moveSpeed;
+            else if (canMove) rb.linearVelocityX = moveInput * moveSpeed;
         }
     }
 }
