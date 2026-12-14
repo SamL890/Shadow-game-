@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Credits.unity
     guid: cc08f684161b4f54a8b2c76abce0826c
   - enabled: 1
-    path: Assets/Scenes/TestLight.unity
+    path: Assets/Scenes/SimpleScene.unity
     guid: 1b92615bb3ff7784baf2bb73218ca214
   - enabled: 1
     path: Assets/Scenes/TestDark.unity
