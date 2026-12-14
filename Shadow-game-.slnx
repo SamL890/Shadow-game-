@@ -1,7 +1,3 @@
-<Solution>
-  <Project Path="NaughtyAttributes.Core.csproj" />
-  <Project Path="NaughtyAttributes.Editor.csproj" />
+﻿<Solution>
   <Project Path="Assembly-CSharp.csproj" />
-  <Project Path="NaughtyAttributes.Test.csproj" />
-  <Project Path="Assembly-CSharp-Editor-firstpass.csproj" />
 </Solution>
