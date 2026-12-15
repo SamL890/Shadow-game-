@@ -70,7 +70,7 @@ public class PlayerMovement : MonoBehaviour
             else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
         }
 
-        if (!groundCheck() && !wallCheck() || (moveInput == 0 && wallCheck()))
+        if (!groundCheck() && !wallCheck() || (moveInput == 0 && wallCheck()) && !(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(fallAnim)))
         {
             playerAnim.Play(fallAnim);
             moveInStatic = moveInput;
@@ -78,8 +78,8 @@ public class PlayerMovement : MonoBehaviour
         else if (moveInput != 0)
         {
             moveInStatic = moveInput;
-            if (wallCheck() && !groundCheck()) playerAnim.Play(wallAnim);
-            else playerAnim.Play(walkAnim);
+            if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(wallAnim)) && (wallCheck() && !groundCheck())) playerAnim.Play(wallAnim); //Animate the WallAnim Animation
+            else if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(walkAnim)) && groundCheck()) playerAnim.Play(walkAnim); //Animate the WalkAnim Animation
         }
         else playerAnim.Play(idleAnim);
     }
@@ -94,12 +94,12 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputAction.CallbackContext ctx)
     {
-        if (ctx.started) // If player holds down the jump button do full power jump
+        if (ctx.canceled) // If player holds down the jump button do full power jump
         {
             if (groundCheck() || (groundCheck() && wallCheck())) Jump(false); // multiple checks exist to stop an issue of Player walljumping while also on ground
             else if (!groundCheck() && wallCheck()) WallJump(false);
         }
-        if (ctx.canceled) // If input Canceled
+        if (ctx.performed) // If input Canceled
         {
             if (groundCheck() || (groundCheck() && wallCheck())) Jump(true);
             else if (!groundCheck() && wallCheck()) WallJump(true);

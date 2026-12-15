@@ -1197,6 +1197,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: jumpForce
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8698697006131698936, guid: 52b915d1da241b045a325fad66a44cd2, type: 3}
+      propertyPath: moveSpeed
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1212,6 +1220,6 @@ SceneRoots:
   - {fileID: 1786234189}
   - {fileID: 148073241}
   - {fileID: 256219021}
-  - {fileID: 305446232}
   - {fileID: 1978059059}
+  - {fileID: 305446232}
   - {fileID: 1406517907}
