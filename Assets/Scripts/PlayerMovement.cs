@@ -1,9 +1,6 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
-using Unity.VisualScripting.Antlr3.Runtime.Tree;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -16,19 +13,20 @@ public class PlayerMovement : MonoBehaviour
     public Rigidbody2D rb;
     public SpriteRenderer spriteRenderer;
     public Animator playerAnim;
+    public float rbGrav;
+    public float rbLindamp;
     public float playerHalfHeight;
+    public float moveY;
 
     [Header("Movement Settings")]
     public float moveSpeed;
     public float jumpForce;
+    public float wallJumpForce; // The force applied to the player when wall jumping
     public float jumpDamp; // the amount the jump is dampened when a lesser jump is performed
     public float gravityForce; // Gravity Value
     public bool canMove;
     public LayerMask interactionLayer;
 
-    [Header("Wall Jump Settings")]
-    public float wallJumpForce; // The force applied to the player when wall jumping
-    public Collider2D currentWall; // Gets current wall
 
     [Header("Animation")]
     public string idleAnim; // Different Animation Variables 
@@ -47,22 +45,21 @@ public class PlayerMovement : MonoBehaviour
 
     void Awake()
     {
+        rbLindamp = rb.linearDamping;
+        rbGrav = rb.gravityScale;
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         Scene scene = SceneManager.GetActiveScene();
-        if (pos.TryGetValue(scene.name, out Vector3 position))
-        {
-            transform.position = position;
-        }
+        if (pos.TryGetValue(scene.name, out Vector3 position)) transform.position = position;
     }
     private void OnDestroy()
     {
         Scene scene = SceneManager.GetActiveScene();
         pos[scene.name] = transform.position;
     }
-
     private void Update()
     {
+        moveY = rb.linearVelocityY;
         if (drawDebug) // Draw Raycasts
         {
             Debug.DrawRay(transform.position, Vector2.down * (playerHalfHeight + 0.1f), Color.green); // Down Raycast
@@ -70,29 +67,50 @@ public class PlayerMovement : MonoBehaviour
             else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
         }
 
-        if (!groundCheck() && !wallCheck() || (moveInput == 0 && wallCheck()) && !(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(fallAnim)))
+
+
+        if (!groundCheck() && !wallCheck() && rb.linearVelocityY > 0 || (moveInput == 0 && wallCheck()) && !(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(jumpAnim)))
+        {
+            playerAnim.Play(jumpAnim);
+            moveInStatic = moveInput;
+            rb.gravityScale = rbGrav;
+            rb.linearDamping = rbLindamp;
+        }
+        else if (!groundCheck() && !wallCheck() && rb.linearVelocityY < 0 || (moveInput == 0 && wallCheck()) && !(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(fallAnim)))
         {
             playerAnim.Play(fallAnim);
             moveInStatic = moveInput;
+            rb.gravityScale = rbGrav;
+            rb.linearDamping = rbLindamp;
         }
         else if (moveInput != 0)
         {
             moveInStatic = moveInput;
-            if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(wallAnim)) && (wallCheck() && !groundCheck())) playerAnim.Play(wallAnim); //Animate the WallAnim Animation
-            else if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(walkAnim)) && groundCheck()) playerAnim.Play(walkAnim); //Animate the WalkAnim Animation
+            if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(wallAnim)) && (wallCheck() && !groundCheck())) //Animate the WallAnim Animation
+            {
+                rb.gravityScale /= 2;
+                rb.linearDamping = 3.5f;
+                playerAnim.Play(wallAnim);
+            }
+            else if (!(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(walkAnim)) && groundCheck()) //Animate the WalkAnim Animation
+            {
+                rb.gravityScale = rbGrav;
+                rb.linearDamping = rbLindamp;
+                playerAnim.Play(walkAnim);
+            }
         }
         else playerAnim.Play(idleAnim);
     }
-
-    public void OnMove(InputAction.CallbackContext ctx) // Move Method
+    
+    // On Movement Method
+    public void OnMove(InputAction.CallbackContext ctx) // Move Method 
     {
         moveInput = ctx.ReadValue<Vector2>().x; // Get the current direction the player is moving, Ex: Pressing Left would return -1, while pressing right would return 1
 
         if (moveInput > 0) spriteRenderer.flipX = false; // Sprite Flippr 
         else if (moveInput < 0) spriteRenderer.flipX = true;
     }
-
-    public void OnJump(InputAction.CallbackContext ctx)
+    public void OnJump(InputAction.CallbackContext ctx) // Jump Method 
     {
         if (ctx.canceled) // If player holds down the jump button do full power jump
         {
@@ -104,14 +122,13 @@ public class PlayerMovement : MonoBehaviour
             if (groundCheck() || (groundCheck() && wallCheck())) Jump(true);
             else if (!groundCheck() && wallCheck()) WallJump(true);
         }
-    }
+    } 
 
+    // Jump Methods
     private void Jump(Boolean can)
     {
         if (!can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce);
         else if (can) rb.linearVelocity = new Vector2(rb.linearVelocityY, jumpForce * jumpDamp);
-        currentWall = null;
-        StartCoroutine(moveCool(false));
     }
     private void WallJump(Boolean can)
     {
@@ -119,6 +136,17 @@ public class PlayerMovement : MonoBehaviour
         else if (can) rb.linearVelocity = new(-(moveInStatic) * wallJumpForce, jumpForce * jumpDamp);
         StartCoroutine(moveCool(true));
     }
+
+    // Check Methods
+    private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); // Check if on ground
+    private bool wallCheck() // Check if on wall 
+    {
+        if (moveInStatic < 0) return Physics2D.Raycast(transform.position, Vector2.left, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Ground")); // Left Wall Check
+        else if (moveInStatic > 0) return Physics2D.Raycast(transform.position, Vector2.right, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Ground")); // Right Wall Check
+        else return false;
+    }
+
+    // Movement Cooldown
     IEnumerator moveCool(Boolean can)
     {
         if (can == true)
@@ -129,19 +157,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    private bool groundCheck() => Physics2D.Raycast(transform.position, Vector2.down, playerHalfHeight + 0.1f, LayerMask.GetMask("Ground")); // Check if on ground
-    private bool wallCheck()
-    {
-        if (moveInStatic < 0) return Physics2D.Raycast(transform.position, Vector2.left, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Wall")); // Left Wall Check
-        else if (moveInStatic > 0) return Physics2D.Raycast(transform.position, Vector2.right, playerHalfHeight * 0.4f + 0.1f, LayerMask.GetMask("Wall")); // Right Wall Check
-        else return false;
-    } // Check if on wall
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Wall")) currentWall = collision.collider;
-    }
-
+    // 
     private void FixedUpdate()
     {
         if (!wallCheck())
