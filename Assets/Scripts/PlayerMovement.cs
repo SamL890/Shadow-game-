@@ -1,9 +1,11 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using Random = UnityEngine.Random;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -16,7 +18,6 @@ public class PlayerMovement : MonoBehaviour
     public float rbGrav;
     public float rbLindamp;
     public float playerHalfHeight;
-    public float moveY;
 
     [Header("Movement Settings")]
     public float moveSpeed;
@@ -36,10 +37,18 @@ public class PlayerMovement : MonoBehaviour
     public string wallAnim;
     public string deathAnim;
 
+    [Header("Sounds")]
+    public AudioSource audSrc;
+    public AudioClip[] stepSounds;
+    public AudioClip[] jumpnfallSounds;
+    enum soundType {step, jumpnfall, die};
+
     [Header("Debug")]
     public float moveInput; // Debug info for movement
     public float moveInStatic; // Saves Move Last Move Input, used for Wall Jump
-    public bool drawDebug;
+    public float moveY; // Y Movement Velocity
+    public bool debugMode; // Debug Mod Activation
+    public bool disSound;
 
     private void Start() => playerHalfHeight = spriteRenderer.bounds.extents.y; // Sets the Variable "playerHalfHeight" to half the players height
 
@@ -59,16 +68,15 @@ public class PlayerMovement : MonoBehaviour
     }
     private void Update()
     {
-        moveY = rb.linearVelocityY;
-        if (drawDebug) // Draw Raycasts
+        if (debugMode) // Draw Raycasts
         {
+            moveY = rb.linearVelocityY;
             Debug.DrawRay(transform.position, Vector2.down * (playerHalfHeight + 0.1f), Color.green); // Down Raycast
             if (moveInStatic < 0) Debug.DrawRay(transform.position, Vector2.left * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Left Raycast
             else if (moveInStatic > 0) Debug.DrawRay(transform.position, Vector2.right * (playerHalfHeight * 0.4f + 0.1f), Color.green); // Right Raycast
         }
 
-
-
+        // Animation Checks
         if (!groundCheck() && !wallCheck() && rb.linearVelocityY > 0 || (moveInput == 0 && wallCheck()) && !(playerAnim.GetCurrentAnimatorStateInfo(0).IsName(jumpAnim)))
         {
             playerAnim.Play(jumpAnim);
@@ -157,13 +165,31 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    // 
-    private void FixedUpdate()
+    // Sound Method
+    public void FootstepSound(soundType type)
+    {
+        if (!disSound)
+        {
+            if (type == soundType.step)
+            {
+                AudioClip randSnd = stepSounds[Random.Range(0, stepSounds.Length)];
+                audSrc.clip = randSnd;
+            }
+            else if (type == soundType.jumpnfall)
+            {
+                AudioClip randSnd = jumpnfallSounds[Random.Range(0, jumpnfallSounds.Length)];
+                audSrc.clip = randSnd;
+            }
+            audSrc.Play();
+        }
+    }
+    // Player Moving Method
+    private void FixedUpdate() 
     {
         if (!wallCheck())
         {
-            if ((moveInput != 0 && canMove)) rb.linearVelocityX = moveInput * moveSpeed;
-            else if (canMove) rb.linearVelocityX = moveInput * moveSpeed;
+            if ((moveInput != 0 && canMove)) rb.linearVelocityX = moveInput * moveSpeed; // Moves the player Object
+            else if (canMove) rb.linearVelocityX = moveInput * moveSpeed; // Ditto
         }
     }
 }
