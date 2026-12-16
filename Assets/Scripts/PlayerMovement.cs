@@ -39,9 +39,10 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Sounds")]
     public AudioSource audSrc;
+    public AudioClip randSnd;
     public AudioClip[] stepSounds;
     public AudioClip[] jumpnfallSounds;
-    enum soundType {step, jumpnfall, die};
+    public enum soundType {step, jumpnfall, die, cling};
 
     [Header("Debug")]
     public float moveInput; // Debug info for movement
@@ -170,16 +171,9 @@ public class PlayerMovement : MonoBehaviour
     {
         if (!disSound)
         {
-            if (type == soundType.step)
-            {
-                AudioClip randSnd = stepSounds[Random.Range(0, stepSounds.Length)];
-                audSrc.clip = randSnd;
-            }
-            else if (type == soundType.jumpnfall)
-            {
-                AudioClip randSnd = jumpnfallSounds[Random.Range(0, jumpnfallSounds.Length)];
-                audSrc.clip = randSnd;
-            }
+            if (type == soundType.step) randSnd = stepSounds[Random.Range(0, stepSounds.Length)];
+            else if (type == soundType.jumpnfall) randSnd = jumpnfallSounds[Random.Range(0, jumpnfallSounds.Length)];
+            audSrc.clip = randSnd;
             audSrc.Play();
         }
     }
