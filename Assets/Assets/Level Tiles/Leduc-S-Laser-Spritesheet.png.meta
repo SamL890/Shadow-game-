@@ -96,7 +96,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 18.1
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -174,12 +174,12 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 52
-        width: 14
-        height: 7
+        x: 0
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,12 +196,12 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_1
       rect:
         serializedVersion: 2
-        x: 29
-        y: 52
-        width: 14
-        height: 7
+        x: 25
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_2
       rect:
         serializedVersion: 2
-        x: 55
-        y: 52
-        width: 14
-        height: 7
+        x: 50
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,20 +240,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_3
       rect:
         serializedVersion: 2
-        x: 81
-        y: 52
-        width: 14
-        height: 9
+        x: 75
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81aa1bec96dea5e10800000000000000
-      internalID: 2187321607736896024
+      spriteID: 396e28811b75184478a7d1d9b9ed9d2f
+      internalID: 1030607726
       vertices: []
       indices: 
       edges: []
@@ -262,20 +262,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_4
       rect:
         serializedVersion: 2
-        x: 107
-        y: 52
-        width: 14
-        height: 7
+        x: 100
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ecd2b03de5e3447f0800000000000000
-      internalID: -629309470936453682
+      spriteID: f04e75fc39489f64f9de38a13fb66c10
+      internalID: -1685564240
       vertices: []
       indices: 
       edges: []
@@ -284,20 +284,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_5
       rect:
         serializedVersion: 2
-        x: 133
-        y: 52
-        width: 14
-        height: 9
+        x: 125
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 90954bb8a90883c30800000000000000
-      internalID: 4339359642228644105
+      spriteID: f6d940920340bad4f83ee8ba63f75f90
+      internalID: 960424622
       vertices: []
       indices: 
       edges: []
@@ -306,20 +306,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_6
       rect:
         serializedVersion: 2
-        x: 158
-        y: 52
-        width: 16
-        height: 12
+        x: 150
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8abd3d64f11b30fd0800000000000000
-      internalID: -2376861430431097944
+      spriteID: 02f909260742f5c4db781c5b070a219d
+      internalID: 1804273337
       vertices: []
       indices: 
       edges: []
@@ -328,20 +328,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_7
       rect:
         serializedVersion: 2
-        x: 185
-        y: 52
-        width: 14
-        height: 25
+        x: 175
+        y: 50
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 32aa7fe6976c628e0800000000000000
-      internalID: -1718467982940198365
+      spriteID: 5b0b7ffe36baf9545a019f7602548aa1
+      internalID: 858834531
       vertices: []
       indices: 
       edges: []
@@ -352,18 +352,18 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 21
-        height: 41
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bcd4c474e101dd550800000000000000
-      internalID: 6187119185308175819
+      spriteID: 56eb6d53beab61e489eb3038c994333f
+      internalID: 1550181902
       vertices: []
       indices: 
       edges: []
@@ -374,18 +374,18 @@ TextureImporter:
         serializedVersion: 2
         x: 25
         y: 0
-        width: 22
-        height: 41
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 391841981f5108cb0800000000000000
-      internalID: -4863863470429011565
+      spriteID: 4f41dc5a65e839d4eb4781a01292dda8
+      internalID: -351703931
       vertices: []
       indices: 
       edges: []
@@ -394,20 +394,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_10
       rect:
         serializedVersion: 2
-        x: 51
+        x: 50
         y: 0
-        width: 22
-        height: 41
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1409df7b314923920800000000000000
-      internalID: 2968597916802715713
+      spriteID: 8bd29eaf1a59a944c9c256f8bc7fad90
+      internalID: 1157953582
       vertices: []
       indices: 
       edges: []
@@ -416,20 +416,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_11
       rect:
         serializedVersion: 2
-        x: 77
+        x: 75
         y: 0
-        width: 22
-        height: 41
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 331d41b987beeeb10800000000000000
-      internalID: 2012804986711626035
+      spriteID: 213deb72f7d60b448bb712f1ac4acd6c
+      internalID: -2011998241
       vertices: []
       indices: 
       edges: []
@@ -438,20 +438,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_12
       rect:
         serializedVersion: 2
-        x: 103
+        x: 100
         y: 0
-        width: 22
-        height: 41
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1b2a5bad6e412c710800000000000000
-      internalID: 1711953790098580145
+      spriteID: 0e296cb1d0ae73246932469468bb148c
+      internalID: 442950165
       vertices: []
       indices: 
       edges: []
@@ -460,20 +460,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_13
       rect:
         serializedVersion: 2
-        x: 133
+        x: 125
         y: 0
-        width: 14
-        height: 24
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93e8e84309c289df0800000000000000
-      internalID: -173339587785093575
+      spriteID: 4ffd868a84ea01145a1636f13d29ad3a
+      internalID: -1810063978
       vertices: []
       indices: 
       edges: []
@@ -482,20 +482,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_14
       rect:
         serializedVersion: 2
-        x: 158
+        x: 150
         y: 0
-        width: 16
-        height: 11
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74c3f9cf087bcaf30800000000000000
-      internalID: 4588243885005683783
+      spriteID: e69b6e4b4a1bfde40b4bee56253f3044
+      internalID: -309655648
       vertices: []
       indices: 
       edges: []
@@ -504,20 +504,20 @@ TextureImporter:
       name: Leduc-S-Laser-Spritesheet_15
       rect:
         serializedVersion: 2
-        x: 185
+        x: 175
         y: 0
-        width: 14
-        height: 6
+        width: 25
+        height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6b550e99c001a1fa0800000000000000
-      internalID: -5829329121370417738
+      spriteID: 192a7e346be0cfc4a92471aac1db30c9
+      internalID: -175007379
       vertices: []
       indices: 
       edges: []
@@ -526,7 +526,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0d5f890da211dc14aae3f5e2a6f9a23c
     internalID: 0
     vertices: []
     indices: 
@@ -534,24 +534,26 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":25.0,"y":50.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Leduc-S-Laser-Spritesheet_0: 9186481879079833850
       Leduc-S-Laser-Spritesheet_1: 1415510187362295620
-      Leduc-S-Laser-Spritesheet_10: 2968597916802715713
-      Leduc-S-Laser-Spritesheet_11: 2012804986711626035
-      Leduc-S-Laser-Spritesheet_12: 1711953790098580145
-      Leduc-S-Laser-Spritesheet_13: -173339587785093575
-      Leduc-S-Laser-Spritesheet_14: 4588243885005683783
-      Leduc-S-Laser-Spritesheet_15: -5829329121370417738
+      Leduc-S-Laser-Spritesheet_10: 1157953582
+      Leduc-S-Laser-Spritesheet_11: -2011998241
+      Leduc-S-Laser-Spritesheet_12: 442950165
+      Leduc-S-Laser-Spritesheet_13: -1810063978
+      Leduc-S-Laser-Spritesheet_14: -309655648
+      Leduc-S-Laser-Spritesheet_15: -175007379
       Leduc-S-Laser-Spritesheet_2: -4292080008154627111
-      Leduc-S-Laser-Spritesheet_3: 2187321607736896024
-      Leduc-S-Laser-Spritesheet_4: -629309470936453682
-      Leduc-S-Laser-Spritesheet_5: 4339359642228644105
-      Leduc-S-Laser-Spritesheet_6: -2376861430431097944
-      Leduc-S-Laser-Spritesheet_7: -1718467982940198365
-      Leduc-S-Laser-Spritesheet_8: 6187119185308175819
-      Leduc-S-Laser-Spritesheet_9: -4863863470429011565
+      Leduc-S-Laser-Spritesheet_3: 1030607726
+      Leduc-S-Laser-Spritesheet_4: -1685564240
+      Leduc-S-Laser-Spritesheet_5: 960424622
+      Leduc-S-Laser-Spritesheet_6: 1804273337
+      Leduc-S-Laser-Spritesheet_7: 858834531
+      Leduc-S-Laser-Spritesheet_8: 1550181902
+      Leduc-S-Laser-Spritesheet_9: -351703931
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
