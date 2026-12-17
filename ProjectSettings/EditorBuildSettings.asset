@@ -12,10 +12,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Credits.unity
     guid: cc08f684161b4f54a8b2c76abce0826c
   - enabled: 1
-    path: Assets/Scenes/TestLight.unity
+    path: Assets/Scenes/SimpleScene.unity
     guid: 1b92615bb3ff7784baf2bb73218ca214
   - enabled: 1
     path: Assets/Scenes/TestDark.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/StartMenu.unity
+    guid: 17d9142ebd0966642bbaf2bd180ecbcc
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 389380d2a288ec8458899f35ba0ab7d9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
